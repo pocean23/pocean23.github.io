@@ -183,7 +183,7 @@ ninja.data = [{
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%70%61%62%61%6E.%62%68%75%79%61%6E@%75%63%6F%6E%6E.%65%64%75", "_blank");
+          window.open("mailto:%70%61%62%61%6E@%62%72%61%6E%64%65%69%73.%65%64%75", "_blank");
         },
       },{
         id: 'social-researchgate',
